@@ -1,1 +1,5 @@
-
+INFO 2026-04-16 User login successful
+WARNING 2026-04-16 Disk usage at 85%
+ERROR 2026-04-16 Failed to connect to database
+INFO 2026-04-16 Retrying connection
+ERROR 2026-04-16 Timeout while connecting to database
